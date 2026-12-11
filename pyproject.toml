@@ -1,7 +1,7 @@
 [project]
 name = "mml-foundations"
 version = "0.1.0"
-description = "Add your description here"
+description = "Solutions, SymPy/NumPy verification notebooks, and pure-Python RREF/rank solver for MML Chapter 2"
 readme = "README.md"
 authors = [
     { name = "olivier_twist", email = "karl.lopes@gmail.com" }
