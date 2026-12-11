@@ -1,0 +1,22 @@
+[project]
+name = "mml-foundations"
+version = "0.1.0"
+description = "Add your description here"
+readme = "README.md"
+authors = [
+    { name = "olivier_twist", email = "karl.lopes@gmail.com" }
+]
+requires-python = ">=3.14"
+dependencies = [
+    "jupyter>=1.1.1",
+    "numpy>=2.5.5",
+    "pytest>=9.2.0",
+    "sympy>=1.14.0",
+]
+
+[project.scripts]
+mml-foundations = "mml_foundations:main"
+
+[build-system]
+requires = ["uv_build>=0.13.9,<0.14.0"]
+build-backend = "uv_build"
